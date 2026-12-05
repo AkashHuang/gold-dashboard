@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-05T10:42:24.870315",
-    "all_markets_closed": false
+    "updated_at": "2026-12-05T19:17:43.771187",
+    "all_markets_closed": true
   },
   "comex_gold": {
     "latest": 3820.1,
@@ -25,12 +25,12 @@
   },
   "london_gold": {
     "latest": 3794.92,
-    "change_pct": 4.155036461892721,
+    "change_pct": 0.0,
     "source": "qt.gtimg.cn"
   },
   "london_silver": {
     "latest": 46.3,
-    "change_pct": 6.755821996771962,
+    "change_pct": 0.0,
     "source": "qt.gtimg.cn"
   },
   "shanghai_gold": {
