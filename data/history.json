@@ -1,22 +1,22 @@
 {
   "instruments": {
     "comex_gold": {
-      "high": 3881.2,
-      "low": 3740.0
+      "high": 3867.1,
+      "low": 3776.7
     },
     "comex_silver": {
-      "high": 47.435,
-      "low": 44.39
+      "high": 47.265,
+      "low": 44.975
     },
     "london_gold": {},
     "london_silver": {},
     "shanghai_gold": {
-      "high": 817.0,
-      "low": 807.0
+      "high": 818.0,
+      "low": 806.0
     },
     "shanghai_silver": {
-      "high": 10.778,
-      "low": 10.777000000000001
+      "high": 10.879,
+      "low": 10.778
     },
     "fx": {},
     "comex_ratio": {
@@ -37,5 +37,5 @@
       "low": 56.49156319643426
     }
   },
-  "date": "2026-12-09"
+  "date": "2026-12-10"
 }
