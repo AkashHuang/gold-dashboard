@@ -1,102 +1,102 @@
 {
   "_meta": {
-    "updated_at": "2026-12-17T15:52:53.869532",
+    "updated_at": "2026-12-17T22:43:23.316840",
     "all_markets_closed": false
   },
   "comex_gold": {
-    "latest": 3705.9,
+    "latest": 3689.6,
     "prev_close": 3638.8,
     "open": 3675.7,
-    "high": 3706.4,
+    "high": 3718.2,
     "low": 3671.0,
-    "change_pct": 1.84,
-    "volume": 26662.0,
+    "change_pct": 1.4,
+    "volume": 62649.0,
     "source": "qt.gtimg.cn"
   },
   "comex_silver": {
-    "latest": 43.415,
+    "latest": 43.48,
     "prev_close": 41.768,
     "open": 42.55,
-    "high": 43.495,
+    "high": 44.035,
     "low": 42.485,
-    "change_pct": 3.94,
-    "volume": 10865.0,
+    "change_pct": 4.1,
+    "volume": 26156.0,
     "source": "qt.gtimg.cn"
   },
   "london_gold": {
-    "latest": 3684.18,
-    "change_pct": 0.33251905652824065,
+    "latest": 3674.54,
+    "change_pct": -0.26165931089142963,
     "source": "qt.gtimg.cn"
   },
   "london_silver": {
-    "latest": 43.18,
-    "change_pct": 1.2426729191090298,
+    "latest": 43.4,
+    "change_pct": 0.5094951366373295,
     "source": "qt.gtimg.cn"
   },
   "shanghai_gold": {
-    "latest": 796.05,
-    "prev_close": 791.0,
-    "high": 796.0,
-    "low": 782.0,
-    "change_pct": 0.6384323640960752,
-    "update_time": "2026骞�12鏈�17鏃� 15:43:55",
+    "latest": 790.0,
+    "prev_close": 797.47,
+    "high": 798.0,
+    "low": 792.0,
+    "change_pct": -0.9367123528157834,
+    "update_time": "2026骞�12鏈�18鏃� 22:41:56",
     "source": "sge.com.cn"
   },
   "shanghai_silver": {
-    "latest": 10.424,
-    "prev_close": 10.18,
+    "latest": 10.422,
+    "prev_close": 10.424,
     "high": 10.424,
-    "low": 10.18,
-    "change_pct": 2.3968565815324165,
-    "update_time": "2026骞�12鏈�17鏃� 15:43:55",
+    "low": 10.423,
+    "change_pct": -0.01918649270913277,
+    "update_time": "2026骞�12鏈�18鏃� 22:41:56",
     "source": "sge.com.cn"
   },
   "fx": {
     "usdcny": {
-      "latest": 6.7136,
+      "latest": 6.7049,
       "prev_close": 6.7101,
       "open": 6.71,
       "high": 6.7166,
-      "low": 6.7084,
-      "change_pct": 0.05,
+      "low": 6.7049,
+      "change_pct": -0.08,
       "source": "qt.gtimg.cn"
     }
   },
   "comex_ratio": {
     "_error": null,
-    "latest": 85.35989865253944,
+    "latest": 84.85740570377185,
     "prev_close": 87.11932579965524,
-    "change_pct": -2.0195601044501696,
+    "change_pct": -2.596347107971247,
     "high": 88.61273142277454,
     "low": 64.85777450257923
   },
   "silver_gold_momentum": {
     "_error": null,
-    "latest": 2.141304347826087,
-    "silver_pct": 3.94,
-    "gold_pct": 1.84,
+    "latest": 2.9285714285714284,
+    "silver_pct": 4.1,
+    "gold_pct": 1.4,
     "change_pct": null
   },
   "london_ratio": {
     "_error": null,
-    "latest": 85.32144511347846,
+    "latest": 84.6668202764977,
     "change_pct": null,
     "high": 88.38651399491096,
     "low": 64.74432408369194
   },
   "shanghai_gold_night": {
-    "latest": 799.9077351423473,
+    "latest": 795.3574047936727,
     "prev_close": 785.0149301525552,
-    "change_pct": 1.8971365279508692,
+    "change_pct": 1.3174876354399556,
     "high": 1022.4566717571978,
     "low": 749.3842815117271,
     "market_state": "实时估算"
   },
   "shanghai_ratio": {
     "_error": null,
-    "latest": 76.36703760552571,
-    "prev_close": 77.70137524557957,
-    "change_pct": -1.7172638654549048,
+    "latest": 75.8011897908271,
+    "prev_close": 76.50326170376056,
+    "change_pct": -0.9177019349214905,
     "high": 78.76745155240674,
     "low": 56.49156319643426
   }
