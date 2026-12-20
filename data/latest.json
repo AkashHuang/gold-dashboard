@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated_at": "2026-12-20T07:37:53.162691",
+    "updated_at": "2026-12-20T10:42:31.611014",
     "all_markets_closed": true
   },
   "comex_gold": {
@@ -85,12 +85,12 @@
     "low": 64.74432408369194
   },
   "shanghai_gold_night": {
-    "latest": 804.8298037198385,
+    "latest": 792.0071792563538,
     "prev_close": 805.093957914704,
-    "change_pct": null,
+    "change_pct": -1.6254970652427516,
     "high": 1022.4566717571978,
     "low": 749.3842815117271,
-    "market_state": "隔夜参考"
+    "market_state": "实时估算"
   },
   "shanghai_ratio": {
     "_error": null,
