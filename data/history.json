@@ -1,17 +1,17 @@
 {
   "instruments": {
     "comex_gold": {
-      "high": 3644.3,
-      "low": 3628.3
+      "high": 3676.6,
+      "low": 3621.4
     },
     "comex_silver": {
-      "high": 42.405,
-      "low": 42.07
+      "high": 42.925,
+      "low": 41.85
     },
     "london_gold": {},
     "london_silver": {},
     "shanghai_gold": {
-      "high": 780.0,
+      "high": 788.0,
       "low": 773.0
     },
     "shanghai_silver": {
