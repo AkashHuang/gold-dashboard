@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-25T22:57:08.662947",
-    "all_markets_closed": false
+    "updated_at": "2026-12-26T08:43:46.170554",
+    "all_markets_closed": true
   },
   "comex_gold": {
     "latest": 3651.5,
@@ -36,10 +36,10 @@
   "shanghai_gold": {
     "latest": 777.5,
     "prev_close": 782.25,
-    "high": 783.0,
+    "high": 785.0,
     "low": 779.0,
     "change_pct": -0.6072227548737615,
-    "update_time": "2026骞�12鏈�28鏃� 22:54:58",
+    "update_time": "2026骞�12鏈�28鏃� 02:29:58",
     "source": "sge.com.cn"
   },
   "shanghai_silver": {
@@ -48,17 +48,17 @@
     "high": 10.089,
     "low": 10.088000000000001,
     "change_pct": -0.019823570224997523,
-    "update_time": "2026骞�12鏈�28鏃� 22:54:58",
+    "update_time": "2026骞�12鏈�28鏃� 02:29:58",
     "source": "sge.com.cn"
   },
   "fx": {
     "usdcny": {
-      "latest": 6.6809,
+      "latest": 6.6808,
       "prev_close": 6.6785,
       "open": 6.673,
       "high": 6.6871,
       "low": 6.673,
-      "change_pct": 0.04,
+      "change_pct": 0.03,
       "source": "qt.gtimg.cn"
     }
   },
@@ -85,12 +85,12 @@
     "low": 64.74432408369194
   },
   "shanghai_gold_night": {
-    "latest": 784.3267268956871,
+    "latest": 777.2483122478177,
     "prev_close": 776.980728856881,
-    "change_pct": 0.9454543421705928,
+    "change_pct": null,
     "high": 1022.4566717571978,
     "low": 749.3842815117271,
-    "market_state": "实时估算"
+    "market_state": "隔夜参考"
   },
   "shanghai_ratio": {
     "_error": null,
