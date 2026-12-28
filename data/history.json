@@ -1,12 +1,12 @@
 {
   "instruments": {
     "comex_gold": {
-      "high": 3677.6,
-      "low": 3621.4
+      "high": 3659.9,
+      "low": 3629.5
     },
     "comex_silver": {
-      "high": 43.065,
-      "low": 41.85
+      "high": 43.24,
+      "low": 42.44
     },
     "london_gold": {},
     "london_silver": {},
@@ -37,5 +37,5 @@
       "low": 56.49156319643426
     }
   },
-  "date": "2026-12-27"
+  "date": "2026-12-28"
 }
