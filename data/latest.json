@@ -1,36 +1,36 @@
 {
   "_meta": {
-    "updated_at": "2026-12-31T16:07:49.960345",
+    "updated_at": "2027-01-01T09:43:52.815307",
     "all_markets_closed": false
   },
   "comex_gold": {
-    "latest": 3571.4,
+    "latest": 3588.9,
     "prev_close": 3533.6,
     "open": 3537.4,
-    "high": 3591.0,
+    "high": 3606.0,
     "low": 3519.4,
-    "change_pct": 1.07,
-    "volume": 33004.0,
+    "change_pct": 1.56,
+    "volume": 98547.0,
     "source": "qt.gtimg.cn"
   },
   "comex_silver": {
-    "latest": 42.38,
+    "latest": 42.54,
     "prev_close": 40.569,
     "open": 40.675,
-    "high": 42.68,
+    "high": 43.48,
     "low": 40.29,
-    "change_pct": 4.46,
-    "volume": 25030.0,
+    "change_pct": 4.86,
+    "volume": 58796.0,
     "source": "qt.gtimg.cn"
   },
   "london_gold": {
-    "latest": 3561.79,
-    "change_pct": 1.084982233877102,
+    "latest": 3577.03,
+    "change_pct": 0.42787474837091,
     "source": "qt.gtimg.cn"
   },
   "london_silver": {
-    "latest": 42.18,
-    "change_pct": 4.405940594059409,
+    "latest": 42.24,
+    "change_pct": 0.1422475106685687,
     "source": "qt.gtimg.cn"
   },
   "shanghai_gold": {
@@ -53,41 +53,41 @@
   },
   "fx": {
     "usdcny": {
-      "latest": 6.667,
+      "latest": 6.665,
       "prev_close": 6.662,
       "open": 6.6623,
       "high": 6.6736,
       "low": 6.6623,
-      "change_pct": 0.08,
+      "change_pct": 0.05,
       "source": "qt.gtimg.cn"
     }
   },
   "comex_ratio": {
     "_error": null,
-    "latest": 84.27088249174139,
+    "latest": 84.36530324400564,
     "prev_close": 87.10098843944883,
-    "change_pct": -3.2492236866805255,
+    "change_pct": -3.140819920023049,
     "high": 88.61273142277454,
     "low": 64.85777450257923
   },
   "silver_gold_momentum": {
     "_error": null,
-    "latest": 4.16822429906542,
-    "silver_pct": 4.46,
-    "gold_pct": 1.07,
+    "latest": 3.1153846153846154,
+    "silver_pct": 4.86,
+    "gold_pct": 1.56,
     "change_pct": null
   },
   "london_ratio": {
     "_error": null,
-    "latest": 84.44262683736368,
+    "latest": 84.68347537878788,
     "change_pct": null,
     "high": 88.38651399491096,
     "low": 64.74432408369194
   },
   "shanghai_gold_night": {
-    "latest": 765.5255453566318,
+    "latest": 769.0458790811324,
     "prev_close": 756.855119198804,
-    "change_pct": 1.1455859830883102,
+    "change_pct": 1.6107124828901678,
     "high": 1022.4566717571978,
     "low": 749.3842815117271,
     "market_state": "实时估算"
